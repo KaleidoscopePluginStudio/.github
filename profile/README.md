@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin/releases"><img src="https://img.shields.io/github/v/release/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin?logo=github&label=Release&color=1bd96a" alt="Latest Release" /></a>
+  <a href="https://github.com/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin/releases"><img src="https://img.shields.io/github/downloads/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin/total?logo=github&label=Downloads&color=6366f1" alt="Downloads" /></a>
   <a href="https://bstats.org/plugin/bukkit/KaleidoscopeCookeryLib/36055"><img src="https://img.shields.io/bstats/servers/36055?label=bStats%20Servers&color=3b82f6" alt="bStats Servers" /></a>
   <a href="https://bstats.org/plugin/bukkit/KaleidoscopeCookeryLib/36055"><img src="https://img.shields.io/bstats/players/36055?label=bStats%20Players&color=10b981" alt="bStats Players" /></a>
   <img src="https://img.shields.io/badge/Paper%20%2F%20Folia-1.21.1%E2%80%9326.3-orange" alt="Paper & Folia 1.21.1-26.3" />
@@ -63,6 +64,16 @@
 1. **`Kaleidoscope<Name>Plugin-<版本>.jar`** —— 开箱即用完整版，内置 `resourcepack/**`，直接放入 `plugins/` 重启即可。
 2. **`Kaleidoscope<Name>Plugin-<版本>-slim.jar`** —— 精简拆包版，不含 `resourcepack/**`，适合自定义资源包合并或外置托管。
 3. **`Kaleidoscope<Name>Plugin-<版本>-resourcepack.zip`** —— 独立外置资源包，搭配 `-slim.jar` 解压至 `plugins/CraftEngine/resources/` 或合入自托管资源包后重启生效。
+
+---
+
+## 统计数据
+
+<p align="center">
+  <a href="https://bstats.org/plugin/bukkit/KaleidoscopeCookeryLib/36055">
+    <img src="https://bstats.org/signatures/bukkit/KaleidoscopeCookeryLib.svg" alt="bStats 统计曲线" />
+  </a>
+</p>
 
 ---
 
