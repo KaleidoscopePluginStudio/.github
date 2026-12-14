@@ -1,20 +1,25 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KaleidoscopePluginStudio/.github/main/profile/banner.jpg" alt="Kaleidoscope Plugin Studio" width="100%" />
+</p>
 
-<img src="https://raw.githubusercontent.com/KaleidoscopePluginStudio/.github/main/profile/banner.jpg" width="780" alt="Kaleidoscope Plugin Studio" />
+<p align="center">
+  <a href="https://github.com/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin/releases"><img src="https://img.shields.io/github/v/release/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin?logo=github&label=Release&color=1bd96a" alt="Latest Release" /></a>
+  <a href="https://bstats.org/plugin/bukkit/KaleidoscopeCookeryLib/36055"><img src="https://img.shields.io/bstats/servers/36055?label=bStats%20Servers&color=3b82f6" alt="bStats Servers" /></a>
+  <a href="https://bstats.org/plugin/bukkit/KaleidoscopeCookeryLib/36055"><img src="https://img.shields.io/bstats/players/36055?label=bStats%20Players&color=10b981" alt="bStats Players" /></a>
+  <img src="https://img.shields.io/badge/Paper%20%2F%20Folia-1.21.1%E2%80%9326.3-orange" alt="Paper & Folia 1.21.1-26.3" />
+  <img src="https://img.shields.io/badge/CraftEngine-26.11%2B-4c8bf5" alt="CraftEngine 26.11+" />
+  <img src="https://img.shields.io/badge/Fabric%20Client-1.21%E2%80%9326.3-8b5cf6" alt="Fabric Client 1.21-26.3" />
+  <a href="https://qun.qq.com/universal-share/share?ac=1&authKey=rzHoizd0h%2BAuWJN7lwcG3o2ieMDa9maHpgJz%2FdN%2FHTm4il746sC%2FbXaWkqIcxLhv&busi_data=eyJncm91cENvZGUiOiI3MTM3NDc0NDMiLCJ0b2tlbiI6IlpJUnY3aDJqZG5nQW1wb1dTQ0NRQ1ZzeFdWTU9ORTZxS0JmWXNKa0kveDh0a2JKc1Q4TjdnaE1UbjJkTHAyejgiLCJ1aW4iOiI0MzQ5NTAxNzkifQ%3D%3D&data=dQuaM0mZNOJwbKHC59aPMnwt1lSEKDOqkdczg9aPVj1FAbnVqHm-IXs5e0Lc6XUWayEUNTlsURh2ZSFG4_76NA&svctype=4&tempid=h5_group_info"><img src="https://img.shields.io/badge/QQ%20%E4%BA%A4%E6%B5%81%E7%BE%A4-713747443-12B7F5?logo=tencentqq&logoColor=white" alt="QQ 交流群 713747443" /></a>
+</p>
 
-# Kaleidoscope Plugin Studio（森罗物语插件组）
-
-**基于 [CraftEngine](https://github.com/Xiao-MoMi/craft-engine) 的《森罗物语》服务端移植插件与统一客户端增强模组 · Minecraft 1.21.1–26.3 · Paper / Folia**
-
-[![Latest Release](https://img.shields.io/github/v/release/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin?style=flat-square&label=Release&color=1976D2)](https://github.com/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin/releases)
-[![Servers](https://img.shields.io/bstats/servers/36055?style=flat-square&label=Servers&color=1565C0)](https://bstats.org/plugin/bukkit/KaleidoscopeCookeryLib/36055)
-[![Players](https://img.shields.io/bstats/players/36055?style=flat-square&label=Players&color=2E7D32)](https://bstats.org/plugin/bukkit/KaleidoscopeCookeryLib/36055)
-[![MineBBS](https://img.shields.io/badge/MineBBS-资源列表-FF8F00?style=flat-square)](https://www.minebbs.com/resources/authors/minesunshineone.88648/)
-[![QQ 群](https://img.shields.io/badge/QQ%E7%BE%A4-713747443-12B7F5?style=flat-square)](https://qun.qq.com/universal-share/share?ac=1&authKey=rzHoizd0h%2BAuWJN7lwcG3o2ieMDa9maHpgJz%2FdN%2FHTm4il746sC%2FbXaWkqIcxLhv&busi_data=eyJncm91cENvZGUiOiI3MTM3NDc0NDMiLCJ0b2tlbiI6IlpJUnY3aDJqZG5nQW1wb1dTQ0NRQ1ZzeFdWTU9ORTZxS0JmWXNKa0kveDh0a2JKc1Q4TjdnaE1UbjJkTHAyejgiLCJ1aW4iOiI0MzQ5NTAxNzkifQ%3D%3D&data=dQuaM0mZNOJwbKHC59aPMnwt1lSEKDOqkdczg9aPVj1FAbnVqHm-IXs5e0Lc6XUWayEUNTlsURh2ZSFG4_76NA&svctype=4&tempid=h5_group_info)
-
-[核心框架（厨房）](https://github.com/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin) · [客户端增强模组](https://github.com/KaleidoscopePluginStudio/KaleidoscopeClientEnhanced_Mod) · [发布版](https://github.com/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin/releases) · [配置手册](https://github.com/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin/blob/main/docs/CONFIGURATION_GUIDE.md) · [bStats](https://bstats.org/author/minesunshineone) · [MineBBS](https://www.minebbs.com/resources/authors/minesunshineone.88648/) · [QQ 群 (713747443)](https://qun.qq.com/universal-share/share?ac=1&authKey=rzHoizd0h%2BAuWJN7lwcG3o2ieMDa9maHpgJz%2FdN%2FHTm4il746sC%2FbXaWkqIcxLhv&busi_data=eyJncm91cENvZGUiOiI3MTM3NDc0NDMiLCJ0b2tlbiI6IlpJUnY3aDJqZG5nQW1wb1dTQ0NRQ1ZzeFdWTU9ORTZxS0JmWXNKa0kveDh0a2JKc1Q4TjdnaE1UbjJkTHAyejgiLCJ1aW4iOiI0MzQ5NTAxNzkifQ%3D%3D&data=dQuaM0mZNOJwbKHC59aPMnwt1lSEKDOqkdczg9aPVj1FAbnVqHm-IXs5e0Lc6XUWayEUNTlsURh2ZSFG4_76NA&svctype=4&tempid=h5_group_info)
-
-</div>
+<p align="center">
+  <a href="https://github.com/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin"><img src="https://img.shields.io/badge/%E6%A0%B8%E5%BF%83%E6%A1%86%E6%9E%B6%EF%BC%88%E5%8E%A8%E6%88%BF%EF%BC%89-2563eb?style=flat" alt="核心框架（厨房）" /></a>
+  <a href="https://github.com/KaleidoscopePluginStudio/KaleidoscopeClientEnhanced_Mod"><img src="https://img.shields.io/badge/%E5%AE%A2%E6%88%B7%E7%AB%AF%E5%A2%9E%E5%BC%BA%E6%A8%A1%E7%BB%84-64748b?style=flat" alt="客户端增强模组" /></a>
+  <a href="https://github.com/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin/releases"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%E7%89%88-64748b?style=flat" alt="最新发布版" /></a>
+  <a href="https://github.com/KaleidoscopePluginStudio/KaleidoscopeCookery_Plugin/blob/main/docs/CONFIGURATION_GUIDE.md"><img src="https://img.shields.io/badge/%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE%E6%89%8B%E5%86%8C-64748b?style=flat" alt="核心配置手册" /></a>
+  <a href="https://www.minebbs.com/resources/authors/minesunshineone.88648/"><img src="https://img.shields.io/badge/MineBBS-64748b?style=flat" alt="MineBBS" /></a>
+  <a href="https://bstats.org/author/minesunshineone"><img src="https://img.shields.io/badge/bStats-64748b?style=flat" alt="bStats" /></a>
+</p>
 
 ---
 
